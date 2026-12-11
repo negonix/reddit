@@ -4,7 +4,7 @@ services:
     restart: always
     container_name: "redlib"
     ports:
-      - 127.0.0.1:8081:8080 # localhost only; Caddy reverse-proxies to this
+      - 8080:8080 # Specify `127.0.0.1:8080:8080` instead if using a reverse proxy
     user: nobody
     read_only: true
     security_opt:
